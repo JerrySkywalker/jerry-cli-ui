@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "presets": {
+    "mist": {
+      "en": "Mist",
+      "zh-CN": "雾青",
+      "colors": {
+        "heading": "89CDE5",
+        "progress": "B0BBC8",
+        "success": "A6D5AA",
+        "warning": "EBCB8B",
+        "failure": "F2A1A1",
+        "title": "E5E9F0",
+        "label": "B0BBC8",
+        "muted": "B0BBC8",
+        "accent": "89CDE5",
+        "separator": "98A6B5",
+        "version": "89CDE5",
+        "user": "E5E9F0",
+        "host": "B0BBC8",
+        "branch": "89CDE5"
+      }
+    },
+    "sand": {
+      "en": "Sand",
+      "zh-CN": "暖砂",
+      "colors": {
+        "heading": "F0CF93",
+        "progress": "C5B9AA",
+        "success": "BAD3AE",
+        "warning": "F2C67D",
+        "failure": "F2AAA5",
+        "title": "ECE6DC",
+        "label": "C5B9AA",
+        "muted": "C5B9AA",
+        "accent": "F0CF93",
+        "separator": "B0A18F",
+        "version": "F0CF93",
+        "user": "ECE6DC",
+        "host": "C5B9AA",
+        "branch": "F0CF93"
+      }
+    },
+    "graphite": {
+      "en": "Graphite",
+      "zh-CN": "素灰",
+      "colors": {
+        "heading": "D9E0E8",
+        "progress": "BBC2CC",
+        "success": "B5D2BF",
+        "warning": "DED1A9",
+        "failure": "E7B6BA",
+        "title": "E7E9ED",
+        "label": "BBC2CC",
+        "muted": "BBC2CC",
+        "accent": "D9E0E8",
+        "separator": "A3ADB9",
+        "version": "D9E0E8",
+        "user": "E7E9ED",
+        "host": "BBC2CC",
+        "branch": "D9E0E8"
+      }
+    },
+    "rainbow": {
+      "en": "Bright rainbow",
+      "zh-CN": "明亮彩虹",
+      "colors": {
+        "heading": "CCB5FF",
+        "progress": "A9CFFF",
+        "success": "A9E6B3",
+        "warning": "FFE091",
+        "failure": "FF9FAD",
+        "title": "F5A9E1",
+        "label": "C3CCD7",
+        "muted": "C3CCD7",
+        "accent": "83E7F3",
+        "separator": "A4B2C4",
+        "version": "FFE091",
+        "user": "FFE091",
+        "host": "A9CFFF",
+        "branch": "CCB5FF"
+      }
+    },
+    "terminal-bright": {
+      "en": "Terminal bright",
+      "zh-CN": "终端原生亮色",
+      "colors": {
+        "heading": "55FFFF",
+        "progress": "55FFFF",
+        "success": "55FF55",
+        "warning": "FFFF55",
+        "failure": "FF5555",
+        "title": "FF55FF",
+        "label": "FFFFFF",
+        "muted": "FFFFFF",
+        "accent": "55FFFF",
+        "separator": "FFFFFF",
+        "version": "FFFF55",
+        "user": "FFFF55",
+        "host": "55FF55",
+        "branch": "FF55FF"
+      },
+      "terminal_colors": {
+        "heading": "bright-cyan",
+        "progress": "bright-cyan",
+        "success": "bright-green",
+        "warning": "bright-yellow",
+        "failure": "bright-red",
+        "title": "bright-purple",
+        "label": "bright-white",
+        "muted": "bright-white",
+        "accent": "bright-cyan",
+        "separator": "bright-white",
+        "version": "bright-yellow",
+        "user": "bright-yellow",
+        "host": "bright-green",
+        "branch": "bright-purple"
+      }
+    }
+  }
+}

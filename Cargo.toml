@@ -1,0 +1,22 @@
+[package]
+name = "jerry-cli-ui"
+version = "0.5.0"
+edition = "2024"
+rust-version = "1.97.1"
+license = "MIT"
+publish = false
+description = "Shared terminal presentation, theme, and per-user locale/UI preference layer for Jerry CLI tools"
+repository = "https://github.com/JerrySkywalker/jerry-cli-ui"
+readme = "README.md"
+
+[dependencies]
+terminal-ui-cliclack = { git = "https://github.com/JerrySkywalker/terminal-ui-contract", rev = "9abfc4f953c1e3497862fd2b70ead1720622ed8a" }
+terminal-ui-contract = { git = "https://github.com/JerrySkywalker/terminal-ui-contract", rev = "9abfc4f953c1e3497862fd2b70ead1720622ed8a" }
+cliclack = "=0.5.6"
+console = "=0.16.6"
+unicode-width = "0.2"
+serde_json = "1"
+serde = { version = "1", features = ["derive"] }
+atomic-write-file = "0.3.1"
+toml = "0.9"
+sys-locale = "=0.3.2"
